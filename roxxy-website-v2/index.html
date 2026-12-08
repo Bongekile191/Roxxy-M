@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d0a">
+<meta name="description" content="Roxxy M — official artist website. Stream New Generation and Ain't no party like radicals party (original), watch reels, and book Roxxy M for performances and collaborations.">
+<meta property="og:title" content="Roxxy M | Official Artist Website">
+<meta property="og:description" content="South African artist. Discover music, videos, artist photos and booking details.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/new-generation-cover.png">
+<title>Roxxy M | Official Artist Website</title>
+<style>
+:root{
+  --bg:#100d0a;
+  --panel:#18130f;
+  --panel-2:#211911;
+  --text:#f6eee3;
+  --muted:#cbbfac;
+  --gold:#ddb66a;
+  --gold-2:#f0d39b;
+  --line:rgba(255,255,255,.09);
+  --shadow:0 20px 60px rgba(0,0,0,.35);
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Inter, Arial, Helvetica, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:radial-gradient(circle at top right, rgba(221,182,106,.16), transparent 24%),linear-gradient(180deg,#100d0a 0%, #120f0d 55%, #0d0b09 100%);color:var(--text);font:16px/1.6 var(--sans)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold-2);outline-offset:4px}
+.skip{position:fixed;left:16px;top:-80px;background:var(--gold);color:#17120c;padding:10px 14px;z-index:100;border-radius:999px}
+.skip:focus{top:16px}
+.wrap{width:min(1180px, calc(100% - 40px));margin:auto}
+.section{padding:92px 0;border-bottom:1px solid var(--line)}
+.eyebrow{display:inline-block;margin-bottom:16px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{font-family:var(--serif)}
+h2{font-size:clamp(2.35rem,4vw,4.5rem);line-height:.96;letter-spacing:-.05em}
+p{color:var(--muted)}
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);background:rgba(16,13,10,.88);border-bottom:1px solid var(--line)}
+.navinner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font:bold clamp(1.6rem,2.5vw,2rem)/1 var(--serif);letter-spacing:-.06em;white-space:nowrap}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;align-items:center;gap:24px}
+.navlinks a{font-size:.92rem;color:var(--muted)}
+.navlinks a:hover,.social-links a:hover{color:var(--gold)}
+.menu{display:none;border:1px solid var(--line);background:transparent;color:var(--text);padding:10px 14px;border-radius:10px}
+.hero{position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 25%, rgba(221,182,106,.22), transparent 18%), radial-gradient(circle at 80% 70%, rgba(143,73,27,.20), transparent 16%), linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.15));pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;min-height:calc(100vh - 78px);padding:56px 0}
+.hero-copy h1{font-size:clamp(4rem,11vw,8.2rem);line-height:.82;letter-spacing:-.08em;margin:0 0 22px}
+.hero-copy h1 em{font-style:normal;color:var(--gold)}
+.tagline{font:normal clamp(1.25rem,2.8vw,2.1rem)/1.18 var(--serif);max-width:580px;color:var(--text)}
+.intro{max-width:560px;margin:18px 0 28px;font-size:1.02rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 22px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#1b140b;font-weight:700;transition:.2s ease}
+.btn:hover{transform:translateY(-1px);background:var(--gold-2)}
+.btn.alt{background:transparent;color:var(--text);border-color:rgba(255,255,255,.28)}
+.btn.alt:hover{background:rgba(255,255,255,.08)}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:center}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.cover-card{padding:18px}
+.cover-card img{width:100%;aspect-ratio:1;border-radius:20px;object-fit:cover}
+.cover-card .meta{padding:16px 4px 4px}
+.cover-card .meta small{display:block;color:var(--gold);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+.cover-card h3{font-size:1.5rem;line-height:1.02;margin-bottom:6px}
+.cover-card p{font-size:.92rem}
+.photo-card{display:flex;flex-direction:column}
+.photo-card img{width:100%;aspect-ratio:1;object-fit:cover}
+.photo-card .caption{padding:14px 16px;font-size:.92rem;color:var(--muted)}
+.social-strip{border-block:1px solid var(--line);background:rgba(255,255,255,.02)}
+.social-strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0}
+.social-links{display:flex;flex-wrap:wrap;gap:18px}
+.social-links a{color:var(--muted);font-size:.95rem}
+.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:34px}
+.section-head p{max-width:480px}
+.releases{display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:22px}
+.release-card{display:grid;grid-template-columns:220px 1fr;gap:22px;padding:20px;border-radius:28px;background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid var(--line);box-shadow:var(--shadow)}
+.release-card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
+.release-card .kind{display:block;font-size:.73rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.release-card h3{font-size:2rem;line-height:.96;margin-bottom:10px}
+.release-card .meta{margin-bottom:14px;color:var(--gold-2);font-size:.9rem}
+.release-card p{margin-bottom:18px}
+.platforms{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.platforms span{padding:7px 10px;border-radius:999px;border:1px solid var(--line);font-size:.76rem;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:36px;align-items:center}
+.about-photo{position:relative;overflow:hidden;border-radius:30px;background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid var(--line);box-shadow:var(--shadow)}
+.about-photo img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.about-photo .stamp{position:absolute;left:18px;bottom:18px;padding:10px 14px;border-radius:999px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.18);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.about-copy h2{margin-bottom:20px}
+.about-copy p + p{margin-top:14px}
+.about-copy .textlink{display:inline-block;margin-top:22px;color:var(--gold);border-bottom:1px solid var(--gold)}
+.gallery-grid{display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:18px}
+.gallery-item{border-radius:28px;overflow:hidden;border:1px solid var(--line);background:var(--panel);box-shadow:var(--shadow)}
+.gallery-item img{width:100%;aspect-ratio:1.05;object-fit:cover}
+.gallery-item .caption{padding:14px 16px;font-size:.92rem}
+.video-grid{display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:18px}
+.video-card{border-radius:28px;overflow:hidden;background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid var(--line);box-shadow:var(--shadow)}
+.video-thumb{position:relative;aspect-ratio:16/11;background:radial-gradient(circle at center, rgba(221,182,106,.18), transparent 36%), #1f1712;display:grid;place-items:center}
+.video-thumb button,.video-thumb a{position:absolute;inset:0;display:grid;place-items:center;border:0;background:transparent;color:inherit}
+.play{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.42);font-size:1.6rem;color:#fff;z-index:1}
+.video-body{padding:18px}
+.video-body h3{font-size:1.45rem;line-height:1.05;margin-bottom:8px}
+.video-body a.inline{display:inline-block;margin-top:12px;color:var(--gold)}
+.press-grid{display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:18px}
+.press-card{padding:22px;border-radius:28px;background:var(--panel-2);border:1px solid var(--line);box-shadow:var(--shadow)}
+.press-card h3{font-size:1.45rem;margin:0 0 10px}
+.booking{background:radial-gradient(circle at 80% 15%, rgba(221,182,106,.16), transparent 22%), linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.02))}
+.booking-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.contact-card{padding:28px;border-radius:30px;border:1px solid var(--line);background:rgba(0,0,0,.18);box-shadow:var(--shadow)}
+.contact-card .email{display:block;margin:16px 0 12px;color:var(--gold-2);overflow-wrap:anywhere}
+footer{padding:30px 0}
+.footer-inner{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+footer p{font-size:.88rem}
+.modal{width:min(820px, 96vw);max-height:90vh;padding:0;background:#140f0c;border:1px solid var(--line);color:var(--text)}
+.modal::backdrop{background:rgba(0,0,0,.8)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
+.modal-head strong{font-size:1rem}
+.close{border:1px solid var(--line);background:transparent;color:var(--text);padding:8px 12px;border-radius:999px}
+.modal-body{padding:12px}
+.modal iframe,.modal video{display:block;width:100%;height:min(70vh, 700px);border:0;background:#000}
+.modal .fallback{display:block;padding:12px 4px 2px;color:var(--gold)}
+@media (max-width: 980px){
+  .hero .wrap,.about-grid,.booking-grid{grid-template-columns:1fr}
+  .releases,.video-grid,.press-grid{grid-template-columns:1fr}
+  .release-card{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr 1fr;order:-1}
+}
+@media (max-width: 760px){
+  .wrap{width:min(100% - 28px, 1180px)}
+  .navlinks{display:none;position:absolute;top:78px;left:0;right:0;padding:14px;background:rgba(16,13,10,.98);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+  .navlinks.open{display:flex}
+  .menu{display:inline-flex}
+  .hero .wrap{min-height:auto;padding:28px 0 54px}
+  .hero-copy h1{font-size:clamp(3.5rem,18vw,5rem)}
+  .section{padding:72px 0}
+  .social-strip .wrap,.section-head,.footer-inner{flex-direction:column;align-items:flex-start}
+  .hero-grid,.gallery-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap navinner">
+    <a class="logo" href="#home">ROXXY <span>M.</span></a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#music">Music</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#videos">Videos</a>
+      <a href="#press">Highlights</a>
+      <a href="#contact">Bookings</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">South African artist · Roxxy M</span>
+      <h1>Roxxy <em>M</em></h1>
+      <p class="tagline">Spreading light, hope and positivity through sound.</p>
+      <p class="intro">Discover Roxxy M’s latest music, artist visuals and performance clips. This official site gives fans, promoters and collaborators a clean place to listen, watch and get in touch.</p>
+      <div class="actions">
+        <a class="btn" href="#music">Stream the music</a>
+        <a class="btn alt" href="#videos">Watch the reels</a>
+      </div>
+    </div>
+    <div class="hero-grid" aria-label="Featured release and artist imagery">
+      <article class="card cover-card">
+        <img src="assets/new-generation-cover.png" alt="New Generation by Roxxy M cover art">
+        <div class="meta">
+          <small>Featured release</small>
+          <h3>New Generation</h3>
+          <p>Out now on major digital streaming platforms.</p>
+        </div>
+      </article>
+      <article class="card photo-card">
+        <img src="./assets/roxxy-photo-2.jpg" alt="Roxxy M portrait wearing sunglasses and patterned scarf">
+        <div class="caption">Professional artist portrait · Roxxy M</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="social-strip">
+  <div class="wrap">
+    <p>Connect with Roxxy M across music and social media.</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/dr_roxxy_m0/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.tiktok.com/@dr_roxxy_m0" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://www.facebook.com/roxxy.m.s.a/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://li.sten.to/fea0a0op" target="_blank" rel="noopener noreferrer">New Generation</a>
+      <a href="https://li.sten.to/gczxc0ih" target="_blank" rel="noopener noreferrer">Radicals Party</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="section" id="music">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Listen now</span>
+          <h2>Official releases.</h2>
+        </div>
+        <p>Two streaming releases are now featured directly on the site so visitors can go straight from discovery to listening.</p>
+      </div>
+      <div class="releases">
+        <article class="release-card">
+          <img src="assets/new-generation-cover.png" alt="New Generation cover art">
+          <div>
+            <span class="kind">Single</span>
+            <h3>New Generation</h3>
+            <div class="meta">Released 10 February 2026</div>
+            <p>A bright, uplifting Roxxy M release with a message of faith, purpose and encouragement.</p>
+            <div class="platforms" aria-label="Available platforms">
+              <span>Spotify</span><span>Apple Music</span><span>iTunes</span><span>YouTube Music</span><span>SoundCloud</span><span>Amazon Music</span>
+            </div>
+            <a class="btn" href="https://li.sten.to/fea0a0op" target="_blank" rel="noopener noreferrer">Stream New Generation</a>
+          </div>
+        </article>
+        <article class="release-card">
+          <img src="assets/radicals-party-cover.png" alt="Ain't no party like radicals party original cover art">
+          <div>
+            <span class="kind">Single</span>
+            <h3>Ain’t no party like radicals party (original)</h3>
+            <div class="meta">Now available on digital streaming platforms</div>
+            <p>An energetic release with bold visuals and a lively performance feel, now added to Roxxy M’s official site.</p>
+            <div class="platforms" aria-label="Available platforms">
+              <span>Spotify</span><span>Apple Music</span><span>iTunes</span><span>YouTube Music</span><span>SoundCloud</span>
+            </div>
+            <a class="btn" href="https://li.sten.to/gczxc0ih" target="_blank" rel="noopener noreferrer">Stream Radicals Party</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-photo">
+        <img src="./assets/roxxy-photo-1.jpg" alt="Roxxy M standing outdoors in a blue varsity jacket">
+        <div class="stamp">Artist image</div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">About Roxxy M</span>
+        <h2>Voice, presence and purpose.</h2>
+        <p>Bongekile Mabindisa, professionally known as <strong>Roxxy M</strong>, is a South African artist whose work brings together music, positivity and personal presence. Her platform reflects creativity, faith and connection with her audience.</p>
+        <p>With an expanding digital footprint across streaming and social media, Roxxy M continues to build a clear, recognisable artist brand — from releases and reels to performance-ready visual presentation.</p>
+        <p>This updated website is designed to present Roxxy M more professionally for event organisers, media contacts, promoters and fans.</p>
+        <a class="textlink" href="https://musicinafrica.net/directory/roxxy-m/" target="_blank" rel="noopener noreferrer">View artist profile on Music In Africa</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="wrap">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow">Artist visuals</span>
+                <h2>Photo gallery.</h2>
+            </div>
+            <p>A selection of lifestyle and editorial portraits.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <figure class="gallery-item">
+                <img src="./assets/roxxy-photo-1.jpg"
+                     alt="Roxxy M standing outdoors smiling with folded arms">
+
+                <figcaption class="caption">
+                    Lifestyle / public-space portrait
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="./assets/roxxy-photo-2.jpg"
+                     alt="Close portrait of Roxxy M wearing sunglasses and patterned scarf">
+
+                <figcaption class="caption">
+                    Editorial-style close portrait
+                </figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
+  <section class="section" id="videos">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Watch</span>
+          <h2>Videos & reels.</h2>
+        </div>
+        <p>The site now features both the original reel and the new Instagram reel you supplied, with direct links back to Instagram.</p>
+      </div>
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-thumb">
+            <span class="play" aria-hidden="true">▶</span>
+            <button type="button" data-reel="https://www.instagram.com/reel/DUjgvS2CJnq" data-title="Featured Instagram reel" aria-label="Watch featured Instagram reel"></button>
+          </div>
+          <div class="video-body">
+            <span class="eyebrow">Instagram</span>
+            <h3>Featured reel</h3>
+            <p>Open the featured reel directly inside the site or view it on Instagram.</p>
+            <a class="inline" href="https://www.instagram.com/reel/DUjgvS2CJnq/" target="_blank" rel="noopener noreferrer">Open original reel</a>
+          </div>
+        </article>
+        <article class="video-card">
+          <div class="video-thumb">
+            <span class="play" aria-hidden="true">▶</span>
+            <button type="button" data-reel="https://www.instagram.com/roxxyempire_records/reel/DZusacGskny" data-title="Roxxy Empire Records reel" aria-label="Watch Roxxy Empire Records reel"></button>
+          </div>
+          <div class="video-body">
+            <span class="eyebrow">Instagram</span>
+            <h3>Roxxy Empire Records reel</h3>
+            <p>New reel added from the Roxxy Empire Records Instagram account.</p>
+            <a class="inline" href="https://www.instagram.com/roxxyempire_records/reel/DZusacGskny/" target="_blank" rel="noopener noreferrer">Open original reel</a>
+          </div>
+        </article>
+        <article class="video-card">
+          <div class="video-thumb">
+            <a href="https://www.tiktok.com/@dr_roxxy_m0" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok profile"><span class="play" aria-hidden="true">↗</span></a>
+          </div>
+          <div class="video-body">
+            <span class="eyebrow">TikTok</span>
+            <h3>More short-form content</h3>
+            <p>Continue the journey on TikTok for more clips, music moments and artist updates.</p>
+            <a class="inline" href="https://www.tiktok.com/@dr_roxxy_m0" target="_blank" rel="noopener noreferrer">Visit TikTok profile</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="press">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Professional positioning</span>
+          <h2>Artist Achievements.</h2>
+        </div>
+        <p>Roxxy M is more than ready for bookings, partnerships and digital promotion.</p>
+      </div>
+      <div class="press-grid">
+        <article class="press-card">
+          <h3>Collaborations</h3>
+          <p>Shared stages with top artists like Kabza De Small and JazziQ, spreading the gospel sound to wider audiences.</p>
+        </article>
+        <article class="press-card">
+          <h3>Performance</h3>
+          <p>Performed in major church events, Clubs and youth empowerment concerts across South Africa.</p>
+        </article>
+        <article class="press-card">
+          <h3>Impact</h3>
+          <p>Dedicated to mentoring young people and using her platform to uplift her community through music and motivation.</p>
+        </article>
+        <article class="press-card">
+          <h3>Social proof & media flow</h3>
+          <p>Instagram, TikTok and Facebook remain connected so the website acts as a central hub rather than replacing your social presence.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section booking" id="contact">
+    <div class="wrap booking-grid">
+      <div>
+        <span class="eyebrow">Bookings · Collaborations · Media</span>
+        <h2>Bring Roxxy M to your platform.</h2>
+        <p>For performance bookings, collaborations, media features or partnership opportunities, reach out directly using the email below.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Roxxy M Empire Records</h3>
+        <a class="email" href="mailto:roxxy.mabindisa82@gmail.com">roxxy.mabindisa82@gmail.com</a>
+        <a class="btn" href="mailto:roxxy.mabindisa82@gmail.com?subject=Booking%20enquiry%20for%20Roxxy%20M">Email for bookings</a>
+        <p style="margin-top:14px">Also connect via Instagram, Facebook or TikTok for artist updates and new content.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div>
+      <a class="logo" href="#home">ROXXY <span>M.</span></a>
+      <p>© <span id="year">2026</span> Roxxy M. All rights reserved.</p>
+    </div>
+    <div class="social-links">
+      <a href="https://www.instagram.com/dr_roxxy_m0/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/roxxy.m.s.a/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.tiktok.com/@dr_roxxy_m0" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="modal" id="reelModal" aria-labelledby="modalTitle">
+  <div class="modal-head">
+    <strong id="modalTitle">Watch reel</strong>
+    <button class="close" id="closeModal" type="button">Close ✕</button>
+  </div>
+  <div class="modal-body" id="modalBody"></div>
+</dialog>
+
+<script>
+const menu = document.getElementById('menu');
+const navlinks = document.getElementById('navlinks');
+menu?.addEventListener('click', () => {
+  const open = navlinks.classList.toggle('open');
+  menu.setAttribute('aria-expanded', String(open));
+});
+navlinks?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navlinks.classList.remove('open');
+  menu.setAttribute('aria-expanded', 'false');
+}));
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const modal = document.getElementById('reelModal');
+const modalBody = document.getElementById('modalBody');
+const modalTitle = document.getElementById('modalTitle');
+const closeModal = document.getElementById('closeModal');
+let opener = null;
+function openReel(url, title){
+  opener = document.activeElement;
+  modalTitle.textContent = title;
+  modalBody.innerHTML = '';
+  const iframe = document.createElement('iframe');
+  iframe.src = url + '/embed/';
+  iframe.title = title;
+  iframe.allow = 'fullscreen; encrypted-media; picture-in-picture';
+  iframe.allowFullscreen = true;
+  modalBody.appendChild(iframe);
+  const fallback = document.createElement('a');
+  fallback.className = 'fallback';
+  fallback.href = url + '/';
+  fallback.target = '_blank';
+  fallback.rel = 'noopener noreferrer';
+  fallback.textContent = 'If the reel does not load here, open it on Instagram ↗';
+  modalBody.appendChild(fallback);
+  modal.showModal();
+}
+document.querySelectorAll('[data-reel]').forEach(btn => {
+  btn.addEventListener('click', () => openReel(btn.dataset.reel, btn.dataset.title || 'Instagram reel'));
+});
+closeModal.addEventListener('click', () => modal.close());
+modal.addEventListener('click', (e) => { if(e.target === modal) modal.close(); });
+modal.addEventListener('close', () => { modalBody.innerHTML = ''; opener?.focus(); });
+</script>
+</body>
+</html>
